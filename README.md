@@ -34,4 +34,4 @@ Fortalecer los conocimientos en programación PHP mediante ejercicios prácticos
 
 ## Autor
 
-Aprendiz del programa de formación ADSO – SENA.
+Johan Esteban Cabrera Tavera -- ADSO -- SENA.
