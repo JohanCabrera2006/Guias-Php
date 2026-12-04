@@ -1,0 +1,1 @@
+<h2>Registro</h2><p>Vista que se ampliará con la operación CREATE en la Guía 11.</p>

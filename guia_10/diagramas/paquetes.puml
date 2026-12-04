@@ -1,0 +1,3 @@
+@startuml
+package "Proyecto MVC" { [index.php] --> [FormularioController]; [FormularioController] --> [Enlaces]; [FormularioController] --> [template.php]; [template.php] --> [nav.php]; [Enlaces] ..> [inicio.php]; }
+@enduml

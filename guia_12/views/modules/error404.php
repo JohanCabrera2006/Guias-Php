@@ -1,0 +1,1 @@
+<h2>404 - Página no encontrada</h2><p>La ruta solicitada no existe.</p><a class="link" href="index.php?action=login">Volver al ingreso</a>

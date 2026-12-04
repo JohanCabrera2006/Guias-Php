@@ -1,0 +1,1 @@
+<h2>404 - Página no encontrada</h2><p>La acción solicitada no existe o no está autorizada.</p>

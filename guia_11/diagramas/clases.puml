@@ -1,0 +1,7 @@
+@startuml
+class Conexion { # conectar(): PDO }
+class UsuarioModel { + registrarUsuario(datos: array): bool }
+class FormularioController { + manejarSolicitud(): void }
+Conexion <|-- UsuarioModel
+FormularioController ..> UsuarioModel
+@enduml

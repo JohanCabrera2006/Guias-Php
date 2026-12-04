@@ -1,0 +1,24 @@
+@startuml
+actor Usuario
+participant index
+participant AuthController
+participant UsuarioModel
+database MySQL
+participant SessionGuard
+Usuario -> index: POST login
+index -> AuthController: iniciarSesion(datos)
+AuthController -> UsuarioModel: obtenerPorEmail(email)
+UsuarioModel -> MySQL: SELECT por email
+MySQL --> UsuarioModel: usuario/hash
+UsuarioModel --> AuthController: usuario
+AuthController -> AuthController: password_verify()
+alt válido
+AuthController -> AuthController: session_regenerate_id()
+AuthController --> Usuario: redirect dashboard
+Usuario -> index: GET dashboard
+index -> SessionGuard: verificar()
+SessionGuard --> Usuario: permitir acceso
+else inválido
+AuthController --> Usuario: credenciales incorrectas
+end
+@enduml

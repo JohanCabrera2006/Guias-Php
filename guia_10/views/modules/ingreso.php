@@ -1,0 +1,1 @@
+<h2>Ingreso</h2><p>Vista que se ampliará con autenticación en la Guía 12.</p>

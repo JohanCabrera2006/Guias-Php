@@ -1,0 +1,1 @@
+<h2>Zona de administración</h2><p>Solo usuarios con rol ADMIN pueden acceder.</p><a class="link" href="index.php?action=dashboard">Volver al panel</a><a class="link" href="index.php?action=logout">Cerrar sesión</a>
