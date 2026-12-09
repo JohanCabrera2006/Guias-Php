@@ -1,0 +1,18 @@
+@startuml
+actor Usuario
+component "public/index.php" as Front
+component RouterController as Router
+component FormularioController as Form
+component UsuarioController as UC
+component UsuarioModel as Model
+database MySQL
+component "Vistas PHP" as Views
+Usuario --> Front
+Front --> Router
+Router --> Form
+Router --> UC
+UC --> Model
+Model --> MySQL
+UC --> Views
+Views --> Usuario
+@enduml
