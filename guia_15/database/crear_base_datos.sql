@@ -1,6 +1,6 @@
-CREATE DATABASE IF NOT EXISTS curso_php_mvcguias_15
+CREATE DATABASE IF NOT EXISTS curso_php_mvc_guias
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-USE curso_php_mvcguias_15;
+USE curso_php_mvc_guias;
 
 CREATE TABLE IF NOT EXISTS usuarios (
     id INT UNSIGNED NOT NULL AUTO_INCREMENT,
