@@ -36,7 +36,9 @@ Fortalecer los conocimientos en programación PHP mediante ejercicios prácticos
 - **Guía 13:** Lectura de múltiples registros, iteración dinámica en vistas y desinfección de datos para prevenir vulnerabilidades XSS.
 - **Guía 14:** Borrado y actualización de registros mediante la arquitectura MVC, incluyendo el borrado lógico de usuarios.
 - **Guía 15:** Ajuste y refactorización del proyecto MVC, organización de responsabilidades y centralización de acciones mediante un controlador de rutas.
+- **Guía 16:** Gestión de relaciones uno a muchos (1:N) en arquitectura MVC con PHP 8.
 
+  
 ## Bases de datos
 
 Las guías que trabajan con MySQL utilizan bases de datos para almacenar y gestionar la información de las aplicaciones.
